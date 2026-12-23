@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "capturedAt": "2026-12-23T20:54:46.643Z",
+  "source": "GitHub Trending",
+  "repositories": [
+    {
+      "rank": 1,
+      "fullName": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 10946,
+      "starsGained": 2976
+    },
+    {
+      "rank": 2,
+      "fullName": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 8911,
+      "starsGained": 1059
+    },
+    {
+      "rank": 3,
+      "fullName": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 12505,
+      "starsGained": 494
+    },
+    {
+      "rank": 4,
+      "fullName": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 27121,
+      "starsGained": 430
+    },
+    {
+      "rank": 5,
+      "fullName": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 43084,
+      "starsGained": 744
+    },
+    {
+      "rank": 6,
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 12878,
+      "starsGained": 508
+    },
+    {
+      "rank": 7,
+      "fullName": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "stars": 32997,
+      "starsGained": 839
+    },
+    {
+      "rank": 8,
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60311,
+      "starsGained": 419
+    },
+    {
+      "rank": 9,
+      "fullName": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 5687,
+      "starsGained": 821
+    },
+    {
+      "rank": 10,
+      "fullName": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 13620,
+      "starsGained": 571
+    }
+  ]
+}
